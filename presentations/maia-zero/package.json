@@ -1,0 +1,14 @@
+{
+  "name": "maia-zero-deck",
+  "private": true,
+  "scripts": {
+    "dev": "slidev --port 3030",
+    "build": "slidev build --base /maia-zero/slides/ --out ../../public/maia-zero/slides",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "51.6.0",
+    "@slidev/theme-default": "0.25.0",
+    "slidev-theme-academic": "3.0.1"
+  }
+}

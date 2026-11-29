@@ -7,9 +7,10 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "npm run build:slides && next build",
     "test": "npm run build",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "build:slides": "npm --prefix presentations/maia-zero run build"
   },
   "dependencies": {
     "next": "^16.2.11",

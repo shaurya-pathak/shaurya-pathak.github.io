@@ -1,0 +1,83 @@
+/* Overrides on top of slidev-theme-academic */
+:root {
+  --accent: #5d8392;
+  --accent-dark: #3f5f6b;
+  --accent-soft: #e3edf0;
+  --ochre: #b8763e;
+  --ink: #ffffff;
+  --panel: #f6f8f9;
+  --line: #dde3e6;
+  --muted: #6b7479;
+  --paper: #181818;
+  --red: #c4423d;
+  --grey-tile: #d8dde0;
+}
+
+.slidev-layout h1 { margin-bottom: 30px; }
+.slidev-layout.cover h1 { max-width: 900px; }
+
+.muted { color: var(--muted) !important; }
+.red { color: var(--red); }
+.accent { color: var(--accent-dark); }
+.ochre { color: var(--ochre); }
+
+/* Big numbers */
+.big { font-size: 150px; font-weight: 600; letter-spacing: -0.05em; line-height: 0.95; }
+.big-sm { font-size: 88px; font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+.big-label { margin-top: 18px; color: var(--muted); font-size: 26px; }
+.hero { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 11%; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 170px; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; margin-top: 190px; }
+
+/* Statement slides */
+.statement { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 11%; gap: 28px; }
+.statement .line { font-size: 54px; font-weight: 400; letter-spacing: -0.035em; line-height: 1.15; max-width: 1040px; }
+.statement .line.small { font-size: 30px; }
+.statement .old { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 3px; }
+
+/* Lists */
+.plain { list-style: none; padding: 0; margin: 0; }
+.big-list { margin-top: 50px; }
+.big-list li { font-size: 40px; font-weight: 400; padding: 14px 0; letter-spacing: -0.02em; }
+
+/* Three words */
+.words { display: flex; flex-direction: column; gap: 26px; margin-top: 90px; }
+.words div { font-size: 64px; font-weight: 400; letter-spacing: -0.035em; }
+
+/* Timeline */
+.timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 190px; }
+.timeline .step { border-top: 3px solid var(--line); padding-top: 22px; }
+.timeline .step.now { border-top-color: var(--accent); }
+.timeline .year { font-family: 'Roboto Mono', ui-monospace, monospace; color: var(--muted); font-size: 18px; }
+.timeline .name { font-size: 34px; font-weight: 600; margin: 12px 0 10px; letter-spacing: -0.02em; }
+.timeline .how { font-size: 22px; color: var(--muted); }
+
+/* Loop diagram */
+.loop { display: grid; grid-template-columns: repeat(4, 1fr); gap: 56px; margin-top: 165px; }
+.loop .node { border: 1px solid var(--line); border-radius: 12px; height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; }
+.loop .node:not(:last-child)::after { content: '→'; position: absolute; right: -42px; color: var(--muted); font-size: 30px; }
+.loop .node.human { border: 2px solid var(--accent); }
+.loop .t { font-size: 36px; font-weight: 400; }
+.loop .d { font-size: 20px; color: var(--accent-dark); margin-top: 6px; }
+.loop-foot { margin-top: 56px; text-align: center; font-size: 22px; color: var(--muted); }
+
+/* Before → after */
+.swaps { display: flex; flex-direction: column; gap: 40px; margin-top: 130px; }
+.swaps div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; font-size: 36px; letter-spacing: -0.02em; }
+.swaps .from { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 2px; }
+.swaps .to::before { content: '→'; color: var(--muted); margin-right: 28px; }
+
+/* Plain findings & opportunities list */
+.findings { margin-top: 36px; display: flex; flex-direction: column; gap: 28px; }
+.findings li { font-size: 26px; line-height: 1.4; color: #3b4347; letter-spacing: -0.015em; }
+.findings li strong { color: var(--paper); font-weight: 650; }
+
+/* Side experiments two-column editorial layout */
+.side-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 110px; }
+.side-cols .col { border-top: 3px solid var(--line); padding-top: 26px; }
+.side-cols .col-k { font-family: 'Roboto Mono', ui-monospace, monospace; font-size: 16px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent-dark); }
+.side-cols .col-h { font-size: 38px; font-weight: 600; letter-spacing: -0.025em; margin: 14px 0 18px; line-height: 1.12; color: var(--paper); }
+.side-cols .col-p { font-size: 22px; line-height: 1.45; color: var(--muted); }
+
+/* Slidev 51 leaves the goto list visible while the dialog is closed. Press G to open it. */
+#slidev-goto-dialog.-top-20 { visibility: hidden; }

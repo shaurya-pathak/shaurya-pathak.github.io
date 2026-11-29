@@ -24,7 +24,7 @@ export default function WorkPage() {
             <p>{project.description}</p>
             {project.href || project.github ? (
               <div className="project-links">
-                {project.href ? <a href={project.href}>Demo</a> : null}
+                {project.href ? <a href={project.href}>{project.linkLabel ?? "Demo"}</a> : null}
                 {project.github ? <a href={project.github}>Source</a> : null}
               </div>
             ) : null}

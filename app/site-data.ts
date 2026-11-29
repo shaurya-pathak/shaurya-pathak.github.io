@@ -9,6 +9,15 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    date: "November 28, 2026",
+    type: "project",
+    tags: ["software", "chess", "simulation"],
+    title: "Maia Zero",
+    excerpt:
+      "Could a reasoning model play chess like a person, including the mistakes? I built a player around limited attention, persistent plans, and adjustable thinking time, then compared its moves with real Lichess games and Maia-2. The interesting question was whether imitating the process could help forecast human decisions.",
+    href: "/work/maia-zero/",
+  },
+  {
     date: "September 26, 2026",
     type: "project",
     tags: ["software", "transit", "simulation"],
@@ -65,6 +74,15 @@ export const posts: Post[] = [
 ];
 
 export const projects = [
+  {
+    id: "maia-zero",
+    name: "Maia Zero",
+    status: "Chess research experiment · 2026",
+    description:
+      "I wanted to see whether a reasoning model could imitate how people play chess, including imperfect plans and missed tactics. I built a player with a visual board, one persistent session per game, and thinking effort that changes with the position. On 96 held-out Lichess positions, its human-move prediction was comparable to Maia-2 within the uncertainty of this small sample. The project explores whether cloning a decision process can help forecast human behavior.",
+    href: "/work/maia-zero/",
+    linkLabel: "Project & slides",
+  },
   {
     id: "muni-enforcement-lab",
     name: "Muni Enforcement Lab",

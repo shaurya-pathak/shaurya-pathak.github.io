@@ -38,3 +38,8 @@ yarn-error.log*
 next-env.d.ts
 /dist/
 /.wrangler/
+
+# Presentation dependencies and generated static slides
+/presentations/*/node_modules/
+/presentations/*/dist/
+/public/maia-zero/slides/
