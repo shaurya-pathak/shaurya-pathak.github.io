@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-type SiteSection = "tools" | "experience" | "about";
+type SiteSection = "tools" | "experience" | "about" | "blog";
 
 export function SiteHeader({ current }: { current?: SiteSection }) {
   return (
@@ -9,6 +9,7 @@ export function SiteHeader({ current }: { current?: SiteSection }) {
         Shaurya Pathak
       </Link>
       <nav className="site-nav" aria-label="Primary navigation">
+        <Link href="/blog/" aria-current={current === "blog" ? "page" : undefined}>Blog</Link>
         <Link href="/work" aria-current={current === "tools" ? "page" : undefined}>
           Tools
         </Link>

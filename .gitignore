@@ -43,3 +43,7 @@ next-env.d.ts
 /presentations/*/node_modules/
 /presentations/*/dist/
 /public/maia-zero/slides/
+
+# Never commit recipient private-key exports or plaintext drafts
+*.pqc-private.json
+/private-drafts/

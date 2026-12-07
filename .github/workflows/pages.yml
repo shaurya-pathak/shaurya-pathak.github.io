@@ -36,6 +36,9 @@ jobs:
       - name: Install presentation dependencies
         run: npm ci --prefix presentations/maia-zero
 
+      - name: Test encrypted post handling
+        run: npm run test:crypto
+
       - name: Build static site
         run: npm run build
 
